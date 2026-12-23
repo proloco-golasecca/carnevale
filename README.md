@@ -10,4 +10,4 @@ La pagina contiene le informazioni confermate: data, luogo e tema One Piece. Ora
 
 Repository previsto: `proloco-golasecca/carnevale`. Dominio: `carnevalea.golasecca.org`, già indicato nel file `CNAME` della repository.
 
-`index.html` è autonomo: non richiede librerie esterne, immagini remote, cookie o JavaScript. L'illustrazione della nave è originale e inclusa come SVG nella pagina.
+`index.html` non richiede librerie esterne, immagini remote, cookie o JavaScript. La foto inviata dall'organizzazione è conservata in `media/carnevale-2027/luffy-statuetta.png` e mostrata nella sezione iniziale.
